@@ -86,8 +86,7 @@ Plan on one focused lesson each week, but the pace and order are flexible. We ca
 
 | Priority | Focus | Topics and evidence of learning |
 |---|---|---|
-| Current | Cortex-M4 and memory foundations | Core registers, the basic interrupt path, memory map, Flash/SRAM, and how startup code and the linker place code and data |
-| Before timers | Clock and interrupt essentials | Learn the system/peripheral clock rate and clock gating needed to calculate timer periods. Review only the NVIC enable, pending, and peripheral-flag steps needed for an interrupt-driven timer. Deep priority and nesting details can wait. |
+| Current | Clock basics and peripheral clock gating | Identify the TM4C123 system clock and enable a timer module; timer configuration and counting come next |
 | 1 | SysTick and general-purpose timers | Generate periodic events, calculate timing from the clock, use timer interrupts, then study input capture and output compare |
 | 2 | Watchdog and uDMA | Configure a watchdog timeout and observe reset behavior; then move data between a peripheral and SRAM using uDMA |
 | 3 | GPIO details and debouncing | Pin multiplexing, pull-up and pull-down resistors, protected pins, and switch debounce; pin multiplexing prepares for communication peripherals |
@@ -111,3 +110,4 @@ Embedded C topics already introduced—pointers, bitwise operations, `volatile`,
 - [Lesson 9 — What the CPU does when an interrupt arrives](lesson-09-exception-entry-and-stack.md)
 - [Lesson 10 — The memory map: Flash and SRAM](lesson-10-memory-map-flash-sram.md)
 - [Lesson 11 — How startup code and the linker place code and data](lesson-11-startup-linker-memory-placement.md)
+- [Lesson 12 — Clock basics and peripheral clock gating](lesson-12-clock-basics-peripheral-gating.md)
